@@ -100,18 +100,16 @@
 | Programme | MCA |
 | Semester | I |
 | Number of modules | 5 |
-| Contact hours | Not provided in the supplied syllabus |
-| Semester examination marks (%) | Not provided in the supplied syllabus |
 
 ## Source and Editorial Notes
 
 - Module order and topic coverage follow the syllabus text supplied by the student.
 - Obvious spelling and terminology issues were normalized for readability (for example, “Dijikstra” to “Dijkstra,” “Kruskal’” to “Kruskal's,” and “SImple” to “Simple”).
 - “Set implementation using bit string” is presented as “Set implementation using bit strings”; the intended topic has not been expanded beyond the source.
-- The supplied syllabus does not specify contact hours or semester examination mark percentages. These fields are intentionally left as **Not provided** rather than estimated.
 
 ## Update History
 
 | Date | Update |
 |---|---|
 | 11 December 2026 | Created the ADS syllabus page from the user-provided five-module syllabus. |
+| 11 December 2026 | Removed the empty contact-hours and semester-examination-marks fields as requested. |
