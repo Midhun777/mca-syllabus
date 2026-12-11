@@ -10,14 +10,6 @@
 
 This document records the five modules supplied for DFCA. The original module descriptions have been organized into topic lists for readability. No topics have intentionally been removed.
 
-| Module | Contact hours | Semester examination marks (%) |
-|---|---:|---:|
-| Module 1 | Not provided | Not provided |
-| Module 2 | Not provided | Not provided |
-| Module 3 | Not provided | Not provided |
-| Module 4 | Not provided | Not provided |
-| Module 5 | Not provided | Not provided |
-
 ---
 
 ## Module 1 — Number Systems, Digital Logic and Combinational Circuits
@@ -180,12 +172,9 @@ The models may use:
 
 ---
 
-## Information not supplied
-
-The source table included columns for **Contact Hours** and **Sem Exam Marks (%)**, but no values were provided for any module. These fields are deliberately marked as **Not provided** rather than estimated.
-
 ## Update history
 
 | Date | Update |
 |---|---|
 | 11 December 2026 | Initial DFCA syllabus document created from the five-module details supplied by the student. |
+| 11 December 2026 | Removed contact-hours and semester-examination-marks fields throughout the document as requested. |
