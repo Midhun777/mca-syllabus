@@ -47,6 +47,6 @@ After completing this course, students should be able to:
 | 4 | CO 4 | Perform client-side and server-side scripting. |
 | 5 | CO 5 | Develop web applications. |
 
----
+## Update History
 
-*Source details supplied for this syllabus have been transcribed and organized. Empty Contact Hours, Semester Examination Marks and Cognitive Levels columns have been omitted.*
+- **11 December 2026:** Added the Web Programming Lab syllabus, all five modules and five course outcomes.
