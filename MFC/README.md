@@ -10,14 +10,6 @@
 
 This document records all five modules supplied for MFC. The source descriptions have been organized into topic groups for readability. The listed topics and stated qualifications (such as “without proof” and “theory only”) have been retained.
 
-| Module | Contact hours | Semester examination marks (%) |
-|---|---:|---:|
-| Module 1 | Not provided | Not provided |
-| Module 2 | Not provided | Not provided |
-| Module 3 | Not provided | Not provided |
-| Module 4 | Not provided | Not provided |
-| Module 5 | Not provided | Not provided |
-
 ---
 
 ## Module 1 — Sets, Relations and Functions
@@ -134,10 +126,6 @@ This document records all five modules supplied for MFC. The source descriptions
 
 ---
 
-## Information not supplied
-
-The source table included columns for **Contact Hours** and **Sem Exam Marks (%)**, but no values were provided for any module. These fields are deliberately marked as **Not provided** rather than estimated.
-
 ## Transcription notes
 
 - The source text contained a corrupted separator in the phrase “Quadratic form … Principal Axis Theorem”; this has been formatted as **Quadratic form — Principal Axis Theorem**.
@@ -149,3 +137,4 @@ The source table included columns for **Contact Hours** and **Sem Exam Marks (%)
 | Date | Update |
 |---|---|
 | 11 December 2026 | Initial MFC syllabus document created from the five-module details supplied by the student. |
+| 11 December 2026 | Removed contact-hours and semester-examination-marks fields throughout the document as requested. |
