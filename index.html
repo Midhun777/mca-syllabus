@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f9fb">
+  <meta name="description" content="A clean, structured reference for MCA course syllabi, modules and course outcomes.">
+  <title>MCA Syllabus — Academic Reference</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="MCA Syllabus home"><span class="brand-mark">M</span><span>MCA <b>Syllabus</b></span></a>
+    <a class="source-link" href="https://github.com/Midhun777/mca-syllabus" target="_blank" rel="noreferrer">Repository <span>↗</span></a>
+  </header>
+  <main class="layout">
+    <section class="intro">
+      <p class="eyebrow">ACADEMIC REFERENCE · SEMESTER I</p>
+      <h1>Your syllabus,<br><span>clearly structured.</span></h1>
+      <p class="intro-copy">A simple, organized place to explore MCA subjects, module-wise topics and course outcomes.</p>
+      <div class="stats"><div><strong>07</strong><span>Subjects</span></div><i></i><div><strong>05+</strong><span>Modules per theory subject</span></div><i></i><div><strong>01</strong><span>Reference</span></div></div>
+    </section>
+    <div class="workspace">
+      <aside class="sidebar">
+        <div class="side-heading"><span>SUBJECTS</span><span id="subject-count">07</span></div>
+        <label class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Find a subject..." autocomplete="off"></label>
+        <nav id="subject-list" aria-label="Subjects"></nav>
+        <p class="side-note">Select a subject to view its syllabus.</p>
+      </aside>
+      <section class="content" aria-live="polite">
+        <div id="welcome" class="welcome">
+          <div class="welcome-icon">M</div>
+          <p class="eyebrow">MCA · SEMESTER I</p>
+          <h2>Choose a subject</h2>
+          <p>Select any subject from the list to explore its modules, topics and course outcomes.</p>
+        </div>
+        <div id="syllabus" class="syllabus hidden">
+          <div class="content-top"><span id="subject-type" class="eyebrow">SUBJECT SYLLABUS</span><a id="github-file" href="#" target="_blank" rel="noreferrer">View source ↗</a></div>
+          <div id="markdown-content" class="markdown"></div>
+        </div>
+        <div id="loading" class="loading hidden"><span class="spinner"></span> Loading syllabus…</div>
+        <div id="error" class="error hidden">Could not load this syllabus. Please try again.</div>
+      </section>
+    </div>
+    <footer><span>Made for learning.</span><span>Content maintained on <a href="https://github.com/Midhun777/mca-syllabus" target="_blank" rel="noreferrer">GitHub</a>.</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
