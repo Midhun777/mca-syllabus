@@ -237,6 +237,7 @@ function renderList(query = "") {
   list.querySelectorAll("button[data-id]").forEach(button => {
     button.addEventListener("click", () => openSubject(button.dataset.id));
   });
+  renderHomeProgress();
 }
 
 function renderTopicTree(topics, subjectId) {
