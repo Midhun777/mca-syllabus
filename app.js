@@ -212,6 +212,16 @@ function getAllProgress() {
   return { ...totals, percent: totals.total ? Math.round((totals.completed / totals.total) * 100) : 0 };
 }
 
+function renderHomeProgress() {
+  const progress = getAllProgress();
+  const percent = document.querySelector("#home-progress-percent");
+  const bar = document.querySelector("#home-progress-bar");
+  const count = document.querySelector("#home-progress-count");
+  if (percent) percent.innerHTML = `${progress.percent}<span>%</span>`;
+  if (bar) bar.style.width = `${progress.percent}%`;
+  if (count) count.textContent = `${progress.completed} of ${progress.total} topics completed`;
+}
+
 function renderList(query = "") {
   const term = query.trim().toLowerCase();
   const filtered = subjects.filter(subject =>
