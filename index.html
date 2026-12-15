@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f9fb">
-  <meta name="description" content="A clean, structured reference for MCA course syllabi, modules and course outcomes.">
+  <meta name="description" content="A clean, structured reference for MCA course syllabi, modules and study progress.">
   <title>MCA Syllabus — Academic Reference</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,7 +15,10 @@
 <body>
   <header class="topbar">
     <a class="brand" href="#" aria-label="MCA Syllabus home"><span class="brand-mark">M</span><span>MCA <b>Syllabus</b></span></a>
-    <a class="source-link" href="https://github.com/Midhun777/mca-syllabus" target="_blank" rel="noreferrer">Repository <span>↗</span></a>
+    <nav class="topbar-actions" aria-label="Main navigation">
+      <button class="tracker-link" id="tracker-link" type="button">Study tracker</button>
+      <a class="source-link" href="https://github.com/Midhun777/mca-syllabus" target="_blank" rel="noreferrer">Repository <span>↗</span></a>
+    </nav>
   </header>
   <main class="layout">
     <section class="intro">
@@ -29,19 +32,30 @@
         <div class="side-heading"><span>SUBJECTS</span><span id="subject-count">07</span></div>
         <label class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Find a subject..." autocomplete="off"></label>
         <nav id="subject-list" aria-label="Subjects"></nav>
-        <p class="side-note">Select a subject to view its syllabus.</p>
+        <p class="side-note">Select a subject to view its syllabus and study progress.</p>
       </aside>
       <section class="content" aria-live="polite">
         <div id="welcome" class="welcome">
           <div class="welcome-icon">M</div>
           <p class="eyebrow">MCA · SEMESTER I</p>
           <h2>Choose a subject</h2>
-          <p>Select any subject from the list to explore its modules, topics and course outcomes.</p>
+          <p>Select a subject to explore its syllabus or open the study tracker to mark individual topics as complete.</p>
         </div>
         <div id="syllabus" class="syllabus hidden">
-          <div class="content-top"><span id="subject-type" class="eyebrow">SUBJECT SYLLABUS</span><a id="github-file" href="#" target="_blank" rel="noreferrer">View source ↗</a></div>
+          <div class="content-top">
+            <span id="subject-type" class="eyebrow">SUBJECT SYLLABUS</span>
+            <div class="content-actions">
+              <div class="view-tabs hidden" id="view-tabs" role="group" aria-label="Subject view">
+                <button type="button" id="view-syllabus" class="active" aria-pressed="true">Syllabus</button>
+                <button type="button" id="view-tracker" aria-pressed="false">Study tracker</button>
+              </div>
+              <a id="github-file" href="#" target="_blank" rel="noreferrer">View source ↗</a>
+            </div>
+          </div>
           <div id="markdown-content" class="markdown"></div>
+          <div id="tracker-view" class="tracker-view hidden"></div>
         </div>
+        <div id="tracker-dashboard" class="tracker-dashboard hidden"></div>
         <div id="loading" class="loading hidden"><span class="spinner"></span> Loading syllabus…</div>
         <div id="error" class="error hidden">Could not load this syllabus. Please try again.</div>
       </section>
