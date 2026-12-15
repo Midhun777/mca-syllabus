@@ -94,7 +94,7 @@
 .topic-parent-check input{width:13px;height:13px;flex:0 0 13px;margin:1px 0 0;accent-color:#4269a9;cursor:pointer}
 @media(max-width:760px){.module-card>summary{grid-template-columns:minmax(0,1fr) 16px 55px 12px}}
 .module-card{position:relative}
-.module-card>details>summary{grid-template-columns:minmax(0,1fr) 66px 14px;padding-left:40px}
+.module-card>details>summary{display:grid;align-items:center;gap:13px;grid-template-columns:minmax(0,1fr) 66px 14px;padding-left:40px;cursor:pointer}
 .module-card>.module-toggle{position:absolute;z-index:2;left:15px;top:15px}
 @media(max-width:760px){.module-card>details>summary{grid-template-columns:minmax(0,1fr) 55px 12px;padding-left:37px}.module-card>.module-toggle{left:13px;top:13px}}
 .module-card>details>summary{list-style:none}
