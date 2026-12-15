@@ -3,99 +3,134 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fff7f7">
+  <meta name="theme-color" content="#f7f7f4">
   <meta name="description" content="MCA Syllabus — a clear academic reference and study progress tracker for MCA Semester I.">
-  <meta property="og:title" content="MCA Syllabus — Study. Track. Progress.">
+  <meta property="og:title" content="MCA Syllabus">
   <meta property="og:description" content="Explore your MCA syllabus, track every topic and measure your semester progress.">
-  <title>MCA Syllabus — Study. Track. Progress.</title>
+  <title>MCA Syllabus — Study and Track</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 </head>
 <body>
   <div class="site-shell">
     <header class="topbar">
-      <a class="brand" href="#" aria-label="MCA Syllabus home">
+      <a class="brand" href="#" id="home-link" aria-label="MCA Syllabus home">
         <span class="brand-mark">M</span>
-        <span class="brand-copy">MCA<span>SYLLABUS</span></span>
+        <span class="brand-name">MCA <strong>Syllabus</strong><small>SEMESTER I · 2026—27</small></span>
       </a>
-      <nav class="topbar-actions" aria-label="Main navigation">
+      <nav class="top-nav" aria-label="Main navigation">
         <a class="nav-item" href="#subjects">Subjects</a>
-        <button class="tracker-link" id="tracker-link" type="button"><span class="nav-dot"></span> Study tracker <span aria-hidden="true">↗</span></button>
-        <a class="source-link" href="https://github.com/Midhun777/mca-syllabus" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <button class="nav-tracker" id="tracker-link" type="button">Study tracker <span aria-hidden="true">↗</span></button>
+        <a class="nav-source" href="https://github.com/Midhun777/mca-syllabus" target="_blank" rel="noreferrer">GitHub ↗</a>
       </nav>
     </header>
 
-    <main class="layout">
-      <section class="intro">
-        <div class="intro-copy-block">
-          <p class="eyebrow"><span class="eyebrow-mark"></span> MCA · SEMESTER I · ACADEMIC REFERENCE</p>
-          <h1>Study smart.<br><span>Track every step.</span></h1>
-          <p class="intro-copy">Your MCA syllabus, broken down into clear modules and topics. Learn at your pace and see your progress take shape.</p>
+    <main class="page-wrap">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> MCA · SEMESTER I · ACADEMIC REFERENCE</p>
+          <h1>Your semester,<br><span>one topic at a time.</span></h1>
+          <p class="hero-description">A clear place to explore your syllabus, organise what you study and keep track of your progress.</p>
           <div class="hero-actions">
-            <button class="primary-action" id="hero-tracker" type="button">Open study tracker <span>↗</span></button>
-            <a class="secondary-action" href="#subjects">Explore subjects <span>↓</span></a>
+            <button class="button button-dark" id="hero-tracker" type="button">Open study tracker <span aria-hidden="true">↗</span></button>
+            <a class="button button-light" href="#subjects">Browse subjects <span aria-hidden="true">↓</span></a>
           </div>
-          <div class="stats">
-            <div><strong>07</strong><span>Listed subjects</span></div><i></i>
-            <div><strong>01</strong><span>Semester reference</span></div><i></i>
-            <div><strong>100%</strong><span>At your own pace</span></div>
+          <div class="hero-meta">
+            <span><strong>07</strong> subjects listed</span>
+            <span class="meta-divider"></span>
+            <span><strong>05</strong> theory modules each</span>
           </div>
         </div>
-        <button class="hero-progress-card" id="hero-progress-card" type="button" aria-label="Open your study tracker">
-          <span class="hero-card-top"><span class="hero-card-label">YOUR SEMESTER</span><span class="hero-card-arrow">↗</span></span>
-          <span class="hero-progress-value" id="home-progress-percent">0<span>%</span></span>
-          <span class="hero-progress-caption">Overall study progress</span>
-          <span class="hero-progress-track"><span id="home-progress-bar"></span></span>
-          <span class="hero-progress-bottom"><span id="home-progress-count">0 topics completed</span><strong>VIEW TRACKER →</strong></span>
-          <span class="hero-card-sticker">KEEP<br>GOING!</span>
+
+        <button class="progress-card" id="hero-progress-card" type="button" aria-label="Open your study tracker">
+          <div class="progress-card-heading">
+            <span>YOUR STUDY PROGRESS</span>
+            <span class="progress-card-arrow">↗</span>
+          </div>
+          <div class="progress-number" id="home-progress-percent">0<span>%</span></div>
+          <p class="progress-caption">Overall completion</p>
+          <div class="progress-track"><span id="home-progress-bar"></span></div>
+          <div class="progress-card-footer">
+            <span id="home-progress-count">0 topics completed</span>
+            <strong>VIEW TRACKER</strong>
+          </div>
+          <div class="progress-card-divider"></div>
+          <div class="progress-card-bottom">
+            <span class="mini-check">✓</span>
+            <span>Small steps add up.</span>
+            <span class="progress-card-note">KEEP GOING</span>
+          </div>
         </button>
       </section>
 
-      <section class="feature-strip" aria-label="Main features">
-        <article class="feature-card feature-tracker">
-          <div class="feature-icon">✓</div>
-          <div><p class="feature-kicker">01 / STUDY TRACKER</p><h2>Make progress visible.</h2><p>Tick off the smallest topics, follow module completion and keep your semester on track.</p></div>
-          <button id="feature-tracker" type="button" aria-label="Open study tracker">↗</button>
-        </article>
-        <article class="feature-card feature-syllabus">
-          <div class="feature-icon">▤</div>
-          <div><p class="feature-kicker">02 / SYLLABUS LIBRARY</p><h2>Everything in order.</h2><p>Browse subject-wise syllabus, module breakdowns and academic reference notes.</p></div>
-          <a href="#subjects" aria-label="Browse subjects">↓</a>
-        </article>
+      <section class="primary-features" aria-label="Main features">
+        <button class="feature-card tracker-feature" id="feature-tracker" type="button">
+          <span class="feature-symbol">✓</span>
+          <span class="feature-copy">
+            <small>01 · STUDY TRACKER</small>
+            <strong>Track every topic</strong>
+            <span>Mark topics as you complete them and see your progress update.</span>
+          </span>
+          <span class="feature-arrow">↗</span>
+        </button>
+        <a class="feature-card syllabus-feature" href="#subjects">
+          <span class="feature-symbol">▤</span>
+          <span class="feature-copy">
+            <small>02 · SYLLABUS LIBRARY</small>
+            <strong>Explore your subjects</strong>
+            <span>Open module-wise syllabus and course reference notes.</span>
+          </span>
+          <span class="feature-arrow">↓</span>
+        </a>
       </section>
 
-      <div class="workspace" id="subjects">
+      <section class="workspace" id="subjects">
         <aside class="sidebar">
-          <div class="side-heading"><span>SUBJECT LIBRARY</span><span id="subject-count">07</span></div>
-          <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search subjects..." autocomplete="off"></label>
-          <div class="subject-group-label">SEMESTER 01</div>
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">YOUR COURSE</p>
+              <h2>Subjects</h2>
+            </div>
+            <span class="subject-total" id="subject-count">07</span>
+          </div>
+          <label class="search-wrap">
+            <span aria-hidden="true">⌕</span>
+            <input id="search" type="search" placeholder="Search subjects" autocomplete="off">
+          </label>
+          <p class="list-label">SEMESTER 01</p>
           <nav id="subject-list" aria-label="Subjects"></nav>
-          <div class="sidebar-note"><span class="note-mark">i</span><p>Choose a subject to view its syllabus and track individual topics.</p></div>
+          <div class="sidebar-footnote">Select a subject to open its syllabus and topic checklist.</div>
         </aside>
 
         <section class="content" aria-live="polite">
           <div id="welcome" class="welcome">
-            <div class="welcome-topline"><span>YOUR LEARNING SPACE</span><span>01 — 07</span></div>
-            <div class="welcome-body">
-              <div class="welcome-icon">M.</div>
-              <p class="eyebrow">WELCOME TO YOUR MCA HUB</p>
-              <h2>One semester.<br><span>One clear plan.</span></h2>
-              <p>Pick a subject from the library, explore its modules, and use the study tracker to mark every topic you finish.</p>
-              <button class="welcome-button" id="welcome-tracker" type="button">Start tracking <span>↗</span></button>
+            <div class="welcome-header">
+              <span>LEARNING SPACE</span>
+              <span>01 / 07</span>
             </div>
-            <div class="welcome-bottom"><span>BUILT FOR CONSISTENT LEARNING</span><span>2026 / 27</span></div>
+            <div class="welcome-content">
+              <span class="welcome-symbol">M</span>
+              <p class="eyebrow">WELCOME TO MCA SYLLABUS</p>
+              <h2>What are you<br>studying today?</h2>
+              <p>Choose a subject from your course list. Explore each module or switch to the study tracker to mark individual topics as complete.</p>
+              <button class="button button-dark" id="welcome-tracker" type="button">Go to study tracker <span aria-hidden="true">↗</span></button>
+            </div>
+            <div class="welcome-footer"><span>STUDY · REVIEW · REPEAT</span><span>2026—27</span></div>
           </div>
 
           <div id="syllabus" class="syllabus hidden">
             <div class="content-top">
-              <span id="subject-type" class="eyebrow">SUBJECT SYLLABUS</span>
+              <div>
+                <p class="eyebrow" id="subject-type">SUBJECT SYLLABUS</p>
+                <p class="content-context">MCA · SEMESTER I</p>
+              </div>
               <div class="content-actions">
                 <div class="view-tabs hidden" id="view-tabs" role="group" aria-label="Subject view">
                   <button type="button" id="view-syllabus" class="active" aria-pressed="true">Syllabus</button>
-                  <button type="button" id="view-tracker" aria-pressed="false">Study tracker</button>
+                  <button type="button" id="view-tracker" aria-pressed="false">Checklist</button>
                 </div>
                 <a id="github-file" href="#" target="_blank" rel="noreferrer">SOURCE ↗</a>
               </div>
@@ -105,21 +140,39 @@
           </div>
 
           <div id="tracker-dashboard" class="tracker-dashboard hidden"></div>
-          <div id="loading" class="loading hidden"><span class="spinner"></span> Loading syllabus…</div>
-          <div id="error" class="error hidden">Could not load this syllabus. Please try again.</div>
+          <div id="loading" class="loading hidden"><span class="spinner"></span> Loading subject…</div>
+          <div id="error" class="error hidden">Could not load this subject. Please try again.</div>
         </section>
-      </div>
+      </section>
+
       <footer class="site-footer">
-        <div class="footer-main">
-          <div class="footer-brand"><span class="brand-mark">M</span><div><strong>MCA SYLLABUS</strong><span>STUDY. TRACK. PROGRESS.</span></div></div>
-          <p class="footer-description">An independent academic companion built to make MCA syllabus planning and study progress easier to follow.</p>
-          <div class="footer-credit"><span>DESIGNED, DEVELOPED & MAINTAINED BY</span><a href="https://github.com/Midhun777" target="_blank" rel="noreferrer">Midhun Mathew ↗</a></div>
+        <div class="footer-top">
+          <div class="footer-brand">
+            <span class="brand-mark">M</span>
+            <div><strong>MCA Syllabus</strong><small>ACADEMIC REFERENCE</small></div>
+          </div>
+          <p>An independent academic companion for organising syllabus content and tracking study progress.</p>
+          <div class="footer-credit">
+            <small>DESIGNED, DEVELOPED & MAINTAINED BY</small>
+            <a href="https://github.com/Midhun777" target="_blank" rel="noreferrer">Midhun Mathew ↗</a>
+          </div>
         </div>
-        <div class="footer-bottom"><span>© 2026 MCA Syllabus. Built for learning.</span><div><a href="https://github.com/Midhun777/mca-syllabus" target="_blank" rel="noreferrer">SOURCE CODE ↗</a><span>ACADEMIC REFERENCE · SEMESTER I</span></div></div>
-        <p class="footer-disclaimer">Syllabus information is maintained as an academic reference. Always verify official syllabus updates and examination details with the university or college.</p>
+        <div class="footer-bottom">
+          <span>© 2026 MCA Syllabus</span>
+          <div><a href="https://github.com/Midhun777/mca-syllabus" target="_blank" rel="noreferrer">SOURCE CODE ↗</a><span>MADE FOR LEARNING</span></div>
+        </div>
+        <p class="footer-disclaimer">Syllabus information is provided as an academic reference. Check official university or college communications for approved updates.</p>
       </footer>
     </main>
   </div>
+
+  <nav class="mobile-nav" aria-label="Quick navigation">
+    <button type="button" id="mobile-home" class="mobile-nav-item active"><span>⌂</span><small>Home</small></button>
+    <a href="#subjects" class="mobile-nav-item" id="mobile-subjects"><span>▤</span><small>Subjects</small></a>
+    <button type="button" id="mobile-tracker" class="mobile-nav-item"><span>✓</span><small>Tracker</small></button>
+    <a href="https://github.com/Midhun777/mca-syllabus" target="_blank" rel="noreferrer" class="mobile-nav-item"><span>⌘</span><small>GitHub</small></a>
+  </nav>
+
   <script src="app.js"></script>
 </body>
 </html>

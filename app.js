@@ -404,6 +404,7 @@ async function openSubject(id, view = "syllabus") {
   if (!subject) return;
 
   active = id;
+  setMobileActive("mobile-subjects");
   renderList(search.value);
   welcome.classList.add("hidden");
   dashboard.classList.add("hidden");
@@ -480,6 +481,7 @@ function renderTrackerDashboard() {
 
 async function openTrackerDashboard() {
   active = "";
+  setMobileActive("mobile-tracker");
   renderList(search.value);
   welcome.classList.add("hidden");
   panel.classList.add("hidden");
@@ -494,6 +496,38 @@ async function openTrackerDashboard() {
   renderList(search.value);
   renderTrackerDashboard();
 }
+
+function setMobileActive(id) {
+  document.querySelectorAll(".mobile-nav-item").forEach(item => item.classList.remove("active"));
+  const activeItem = document.querySelector(`#${id}`);
+  if (activeItem) activeItem.classList.add("active");
+}
+
+function openHome() {
+  active = "";
+  renderList(search.value);
+  welcome.classList.remove("hidden");
+  panel.classList.add("hidden");
+  dashboard.classList.add("hidden");
+  loading.classList.add("hidden");
+  error.classList.add("hidden");
+  document.querySelector("#view-tabs").classList.add("hidden");
+  trackerLink.classList.remove("active");
+  setMobileActive("mobile-home");
+  history.replaceState(null, "", location.pathname + location.search);
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+document.querySelector("#home-link").addEventListener("click", event => {
+  event.preventDefault();
+  openHome();
+});
+
+["hero-tracker", "hero-progress-card", "feature-tracker", "welcome-tracker", "mobile-tracker"]
+  .forEach(id => document.querySelector(`#${id}`).addEventListener("click", openTrackerDashboard));
+
+document.querySelector("#mobile-home").addEventListener("click", openHome);
+document.querySelector("#mobile-subjects").addEventListener("click", () => setMobileActive("mobile-subjects"));
 
 search.addEventListener("input", () => renderList(search.value));
 
